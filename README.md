@@ -24,7 +24,7 @@ The engine loads data from a CSV file and allows executing basic SQL queries int
 
 1. **Clone the repository:**
 
-git clone https://github.com/Dhanasirikoppisetti/mini_sql_engine.git
+git clone https://github.com/suryaram222/mini_sql_engine.git
 cd mini_sql_engine
 Ensure Python 3 is installed (Python 3.10+ recommended).
 
